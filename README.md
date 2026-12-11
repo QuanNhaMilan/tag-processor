@@ -233,9 +233,6 @@ taxonomy as a working example, the engine makes no assumptions about the
 underlying domain. You can swap `tags.json` to normalize e-commerce product
 attributes, research dataset labels, document taxonomies, or any other
 whitespace-delimited metadata vocabulary.
-```
-
----
 
 ## File Layout
 
