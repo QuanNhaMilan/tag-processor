@@ -1,0 +1,31 @@
+{
+  "canonical_mappings": {
+    "@architecture": "building urban_structure",
+    "@autumn": "autumn_forest autumn_leaves fall_foliage",
+    "@coastal": "seaside shoreline | -desert",
+    "@digital_media": "photography digital_photo",
+    "@forest": "autumn_forest woodland pine_woods",
+    "@golden_hour": "warm_sunset_light dusk_glow | -night_sky",
+    "@landscape": "scenic vista landscape_view panoramic_nature",
+    "@monochrome": "black_and_white grayscale b&w",
+    "@mountain": "mountains alpine_peak mountain_range | -underwater",
+    "@natural_lighting": "[-artificial_lighting -studio_strobe]",
+    "@night_sky": "[stars moon] astrophotography",
+    "@ocean": "sea ocean_view",
+    "@photography": "raw_photo dslr_photo",
+    "@sunset": "sunset_sky dusk | -night_sky",
+    "@wildlife": "wild_animal nature_fauna"
+  },
+  "pending": {
+    "@high_key_lighting/@low_key_lighting": "lighting_setup | -studio_strobe",
+    "@portrait/@group_photo": "person_present people_tag",
+    "@vector_art/@raster_art": "[digital_art/illustration -photography]",
+    "@wildlife{nature|outdoor}/@domestic_animal{indoor|pet}": "fauna creature | -illustration"
+  },
+  "contradiction": {
+    "@indoor/@outdoor": "natural_light architectural_interior",
+    "|@daytime/@nighttime|": "long_exposure"
+  },
+  "blacklist": "img_final untitled_file draft_v2 temp_tag watermark_removed",
+  "whitelist": "raw_format editorial_use"
+}
