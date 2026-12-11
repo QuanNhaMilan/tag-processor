@@ -1,4 +1,3 @@
-```markdown
 # tag-processor
 
 A rule-driven **metadata & tag normalization engine** with an interactive
@@ -256,4 +255,3 @@ Then run:
 ```bash
 pip install textual
 python app.py
-```
